@@ -1,10 +1,10 @@
 {
   "manifest_version": 3,
-  "name": "纪念币钞填表助手",
+  "name": "纪念币纪念钞信息填写助手",
   "description": "粘贴一份预约信息，核对后填入当前网页的空白栏。支持本机保存与离线演练。",
   "version": "1.0.0",
   "permissions": ["activeTab", "scripting", "storage"],
   "icons": {"16":"16.png","32":"32.png","48":"48.png","128":"128.png"},
-  "action": {"default_title":"纪念币钞填表助手","default_popup":"popup.html"},
+  "action": {"default_title":"纪念币纪念钞信息填写助手","default_popup":"popup.html"},
   "content_security_policy":{"extension_pages":"script-src 'self'; object-src 'none'; connect-src 'none'; img-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'"}
 }
